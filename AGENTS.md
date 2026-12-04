@@ -34,6 +34,8 @@ Hay un ejemplo ficticio entero en [`ejemplo/`](ejemplo/): la transcripción y lo
 - **Sus herramientas, solo con permiso.** Si tienes acceso a sus transcripciones (Meet, Zoom, Teams, Drive) o a su
   gestor de tareas (Linear, Jira, Asana, ClickUp, Notion, GitHub), pregunta antes de leer o escribir en cada una.
   Para crear tareas, sigue el paso 5.
+- **Este repo, solo para leerlo.** Lee las instrucciones y las plantillas en GitHub. Si necesitas clonarlo,
+  hazlo en una carpeta temporal nueva, nunca en su carpeta ni en la de su reunión.
 - **Idioma y trato:** la variante del español de la persona y su trato.
 
 ## 2. Los pasos
