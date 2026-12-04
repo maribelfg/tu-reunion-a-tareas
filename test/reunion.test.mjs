@@ -30,7 +30,7 @@ test('la frase de mejora se reconoce arriba y se cuenta en README y CONTRIBUTING
 });
 
 test('reglas que no se pueden perder', () => {
-  for (const t of ['Una pregunta cada vez.', 'Todo sale de la transcripción.', 'Si no hay una frase que lo sostenga, no va.',
+  for (const t of ['Una pregunta cada vez.', 'Si necesitas clonarlo, hazlo en una carpeta temporal nueva', 'Todo sale de la transcripción.', 'Si no hay una frase que lo sostenga, no va.',
     'Ni responsables ni fechas inventados.', '«sin responsable»', '«sin fecha»', 'Una decisión es lo que se confirmó.',
     'mire si su empresa lo permite', 'pregunta antes de leer o escribir en cada una', 'los mismos apartados, en el mismo orden',
     'que cada frase entre comillas esté de verdad en la transcripción', 'Si ya existe, no la pises',
